@@ -400,6 +400,9 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-accepted-to-the-47th-ieee-real-time-systems-symposium-rtss-2026-reintegrating-ros-2-into-rtos-a-native-deterministic-real-time-execution-scheme-一篇论文被第-47-届-ieee-real-time-systems-symposium-rtss-2026-接收-reintegrating-ros-2-into-rtos-a-native-deterministic-real-time-execution-scheme",
           title: 'One paper accepted to the 47th IEEE Real-Time Systems Symposium (RTSS) 2026: “Reintegrating...',
           description: "",
+          section: "News",},{id: "news-one-paper-accepted-to-journal-of-systems-architecture-jsa-timing-analysis-and-optimization-of-cause-effect-chains-for-external-events-with-finite-validity-intervals-一篇论文被-journal-of-systems-architecture-jsa-接收-timing-analysis-and-optimization-of-cause-effect-chains-for-external-events-with-finite-validity-intervals",
+          title: 'One paper accepted to Journal of Systems Architecture (JSA): “Timing analysis and optimization...',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
